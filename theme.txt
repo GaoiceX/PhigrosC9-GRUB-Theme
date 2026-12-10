@@ -1,0 +1,48 @@
+# Vault —— 底图 4.png + 霓虹外框
+# 样式取样自 wiki.pigeon-games.com 的 .phi-dialog 弹窗
+# 坐标一律用「整数百分比 + 像素」，GRUB 不认小数百分比（会报 invalid number）
+
+desktop-image: "background.png"
+desktop-image-scale-method: "stretch"
+desktop-color: "#02060a"
+title-text: ""
+terminal-font: "Saira Condensed Regular 16"
+
+# 底部装饰句（先定义 = 最后画 = 在最上层）
++ label {
+    left = 13%+6
+    top = 64%+8
+    width = 60%
+    align = "left"
+    text = "— What do you want more than a Happy ending? —"
+    font = "Saira Condensed Regular 19"
+    color = "#a9c6d9"
+}
+
+# 框内底部：操作提示
++ label {
+    left = 13%+6
+    top = 60%+2
+    width = 60%
+    align = "left"
+    text = "↑↓  SELECT    ENTER  BOOT    e  EDIT    c  CONSOLE"
+    font = "Saira Condensed Regular 15"
+    color = "#c3d6e4"
+}
+
+# 大外框 + 启动项（最后定义 = 最先画 = 在最下层）
++ boot_menu {
+    left = 7%+16
+    top = 27%+8
+    width = 40%+12
+    height = 42%+10
+    item_font = "Saira Condensed Regular 26"
+    item_color = "#dbe8f5"
+    selected_item_color = "#ffffff"
+    item_height = 56
+    item_padding = 26
+    item_spacing = 16
+    menu_pixmap_style = "frame_*.png"
+    selected_item_pixmap_style = "select_*.png"
+    scrollbar = false
+}
